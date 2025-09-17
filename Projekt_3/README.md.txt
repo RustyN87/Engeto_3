@@ -47,6 +47,5 @@ Code,Location,Registered,Envelopes,Valid,Občanská demokratická strana,Česká
 586056,Blatnička,356,239,238,16,0,0,14,0,10,17,3,0,1,0,0,23,0,4,58,0,5,42,0,0,0,2,43,0,0
 ...
 
-Licence
 
-Projekt je distribuován pod MIT licencí (https://opensource.org/licenses/MIT).
+
